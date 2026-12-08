@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Max Behzadi
@@ -108,6 +107,18 @@ I am developing practical AI engineering skills through focused labs and applica
 | **[StereumLabs](https://www.stereumlabs.com)** | Infrastructure-focused web application interfaces | Next.js, TypeScript |
 | **[RockLogic Website](https://rocklogic.at)** | Company website and CMS integration | Next.js, Mantine, Contentful |
 | **Internal Business Tools** | API integrations, permissions, database-backed applications and UI modernization | ASP.NET Core, Angular, WPF, SQL |
+
+### Recent Projects & Contributions
+
+| Project | My role & contribution | Technologies |
+|:--|:--|:--|
+| **[VIACO](https://github.com/maxbehzadi/viaco)** ([MVP](https://github.com/maxbehzadi/viaco-mvp)) | **Full-stack engineer** — built the multilingual public site and demo-request flow, plus tenant-scoped onboarding, knowledge capture, cited AI mentoring and management dashboards. | Next.js, TypeScript, .NET, Angular, PostgreSQL, Qdrant |
+| **[Preisma React](https://github.com/maxbehzadi/preisma-react)** | **Frontend developer** — created a product UI prototype from a v0-generated scaffold. | Next.js, React, TypeScript, Tailwind CSS |
+| **[Preisma Blazor](https://github.com/maxbehzadi/preisma-blazor)** | **Blazor developer** — migrated the prototype's styling setup to Tailwind CSS 4. | Blazor, C#, Tailwind CSS 4 |
+| **[PDFClean](https://github.com/maxbehzadi/pdf-clean)** | **Application developer** — built offline PDF extraction and cleanup with math-aware structured exports, SwiftUI workflows and tests. | Swift, SwiftUI, PDFKit |
+| **[Persian AI Engineering Books](https://github.com/maxbehzadi/fa-books)** | **Author & maintainer** — wrote Persian-language AI engineering lessons and a companion interview Q&A book. | AI engineering, technical writing |
+| **[Azure Homelab](https://github.com/maxbehzadi/azure_homelab)** | **Project developer** — defined a local-only Azure/AI learning lab and its safety boundaries; prototype is in early development. | Azure, Docker, Kubernetes, Foundry Local |
+| **[Vek](https://github.com/madiseh/Vek)** | **Open-source contributor** — implemented DataGrid ARIA keyboard navigation, interactive docs and unit tests. | C#, Blazor, accessibility |
 
 <details>
 <summary><b>More projects</b></summary>
