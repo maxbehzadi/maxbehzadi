@@ -106,6 +106,8 @@ I am developing practical AI engineering skills through focused labs and applica
 | **[StereumPlus](https://www.stereumplus.com)** | Authentication, server lifecycle operations, metrics and integrations | .NET, Angular, TypeScript |
 | **[StereumLabs](https://www.stereumlabs.com)** | Infrastructure-focused web application interfaces | Next.js, TypeScript |
 | **[RockLogic Website](https://rocklogic.at)** | Company website and CMS integration | Next.js, Mantine, Contentful |
+| **Preisma Customer ChatBot** | Customer chatbot development for Preisma | Customer support, chatbot |
+| **Preisma Mobile App** | Cross-platform mobile app development for Preisma | .NET MAUI, C# |
 | **Internal Business Tools** | API integrations, permissions, database-backed applications and UI modernization | ASP.NET Core, Angular, WPF, SQL |
 
 ### Recent Projects & Contributions
